@@ -82,7 +82,6 @@ int main(int argc, char** argv)
             auto msg = can_device->read();
             wp_device.process(msg);
         }
-        wp_device.resetFullUpdate();
         std::cout << wp_device.getStatus() << std::endl;
     }
     else if (cmd == "start" || cmd == "stop") {
